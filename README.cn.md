@@ -30,8 +30,8 @@ x install jreleaser
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
 - **CI-Tests** (-1/10) — no pull request found
+- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
@@ -48,7 +48,7 @@ x install jreleaser
 
 ## 流行度
 
-- **Star**: 1,251 · **Fork**: 161 · **开放 issue**: 1,342 · **贡献者**: 116
+- **Star**: 1,250 · **Fork**: 161 · **开放 issue**: 1,342 · **贡献者**: 116
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install jreleaser
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 3 | 1 | 1 | 2 | 3 | 34 |
-| last60d | 2026-09-29 | 3 | 5 | 1 | 6 | 4 | 44 |
-| 90d | 2026-08-30 | 4 | 6 | 1 | 9 | 6 | 47 |
-| last180d | 2026-06-01 | 5 | 11 | 2 | 20 | 8 | 99 |
-| 360d | 2025-12-03 | 8 | 42 | 2 | 66 | 22 | 253 |
-| last720d | 2024-12-08 | 14 | 84 | 3 | 171 | 48 | 537 |
+| 30d | 2026-10-30 | 3 | 1 | 1 | 2 | 3 | 0 |
+| last60d | 2026-09-30 | 3 | 5 | 1 | 6 | 4 | 44 |
+| 90d | 2026-08-31 | 4 | 6 | 1 | 9 | 6 | 44 |
+| last180d | 2026-06-02 | 5 | 11 | 2 | 20 | 8 | 99 |
+| 360d | 2025-12-04 | 8 | 42 | 2 | 66 | 22 | 248 |
+| last720d | 2024-12-09 | 14 | 84 | 3 | 171 | 48 | 537 |
 
 ## Release 资产
 
@@ -137,4 +137,4 @@ jreleaser 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261128.yml` · 2026-11-28T07:31:55Z._
+_数据快照: `data/card/261129.yml` · 2026-11-29T07:05:21Z._
