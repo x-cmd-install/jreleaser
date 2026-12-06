@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2561,
       "digest": "sha256:6ff2c80ca6e678861504db834f29bfb51d1353a36eca5aba3fad3578e14f221f",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-10-31T09:24:48Z",
       "updated_at": "2026-10-31T09:24:48Z",
       "browser_download_url": "https://github.com/jreleaser/jreleaser/releases/download/v1.27.0/checksums_sha256.txt"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 821,
       "digest": "sha256:147903aa269d121ba468d0aa74737716f4aca75fac0254d261b661ef85491644",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-10-31T09:24:48Z",
       "updated_at": "2026-10-31T09:24:49Z",
       "browser_download_url": "https://github.com/jreleaser/jreleaser/releases/download/v1.27.0/checksums_sha256.txt.asc"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 43518607,
       "digest": "sha256:3e9b9131ad4e8445b007c234d219ea09482f59aaeb891b12bfec4e16c7cdfa44",
-      "download_count": 460,
+      "download_count": 470,
       "created_at": "2026-10-31T09:24:52Z",
       "updated_at": "2026-10-31T09:24:54Z",
       "browser_download_url": "https://github.com/jreleaser/jreleaser/releases/download/v1.27.0/jreleaser-1.27.0.zip"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 89654646,
       "digest": "sha256:c0c1bd8e280fc79b6b0963807a9b918883e5f0e86032b4fbaf2132b4958c5f5b",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-10-31T09:25:10Z",
       "updated_at": "2026-10-31T09:25:14Z",
       "browser_download_url": "https://github.com/jreleaser/jreleaser/releases/download/v1.27.0/jreleaser-installer-1.27.0-osx-x86_64.pkg"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 90571576,
       "digest": "sha256:75aba318eed6962a4bf79dd6e74413b67b7cfae3887d881b7e744e1f1ca4f636",
-      "download_count": 370,
+      "download_count": 381,
       "created_at": "2026-10-31T09:25:15Z",
       "updated_at": "2026-10-31T09:25:17Z",
       "browser_download_url": "https://github.com/jreleaser/jreleaser/releases/download/v1.27.0/jreleaser-installer-1.27.0-windows-x86_64.msi"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 30124363,
       "digest": "sha256:23e33008977c309e92081e64c1b41376f1c1d248b4878ececacbdf66e4745e69",
-      "download_count": 89,
+      "download_count": 91,
       "created_at": "2026-10-31T09:25:28Z",
       "updated_at": "2026-10-31T09:25:29Z",
       "browser_download_url": "https://github.com/jreleaser/jreleaser/releases/download/v1.27.0/jreleaser-native-1.27.0-linux-x86_64.zip"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 29273612,
       "digest": "sha256:b8565326296839e4165bdd9d78fa0847a21e0b68721b773c0755620971c7bae1",
-      "download_count": 30,
+      "download_count": 32,
       "created_at": "2026-10-31T09:25:31Z",
       "updated_at": "2026-10-31T09:25:33Z",
       "browser_download_url": "https://github.com/jreleaser/jreleaser/releases/download/v1.27.0/jreleaser-native-1.27.0-osx-x86_64.zip"
@@ -2011,7 +2011,7 @@
       "state": "uploaded",
       "size": 821,
       "digest": "sha256:1d231e6767eb4c62e023e5b2072c4e8c9ff063580ca1966060f981afc538252f",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-10-31T09:26:03Z",
       "updated_at": "2026-10-31T09:26:03Z",
       "browser_download_url": "https://github.com/jreleaser/jreleaser/releases/download/v1.27.0/jreleaser-standalone-1.27.0-windows-x86_64.zip.asc"
@@ -2047,7 +2047,7 @@
       "state": "uploaded",
       "size": 48357069,
       "digest": "sha256:ed2c86583cca6fdbb9baaeaa2f135a10f7a74092b6200e0d604738b22c6bd52f",
-      "download_count": 3624,
+      "download_count": 3721,
       "created_at": "2026-10-31T09:26:04Z",
       "updated_at": "2026-10-31T09:26:05Z",
       "browser_download_url": "https://github.com/jreleaser/jreleaser/releases/download/v1.27.0/jreleaser-tool-provider-1.27.0.jar"
