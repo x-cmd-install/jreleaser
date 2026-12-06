@@ -30,8 +30,8 @@ Overall score: **7.1 / 10**
 
 Lowest-scoring checks:
 
-- **CI-Tests** (-1/10) — no pull request found
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **CI-Tests** (-1/10) — no pull request found
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,249 · **Forks**: 162 · **Open issues**: 1,342 · **Contributors**: 116
+- **Stars**: 1,250 · **Forks**: 161 · **Open issues**: 1,342 · **Contributors**: 116
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 1 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 3 | 5 | 2 | 6 | 4 | 44 |
-| 90d | 2026-09-06 | 3 | 5 | 2 | 8 | 6 | 44 |
-| last180d | 2026-06-08 | 5 | 11 | 3 | 19 | 7 | 99 |
-| 360d | 2025-12-10 | 8 | 42 | 3 | 63 | 21 | 248 |
-| last720d | 2024-12-15 | 14 | 84 | 4 | 171 | 48 | 536 |
+| 30d | 2026-11-06 | 1 | 1 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 3 | 5 | 2 | 6 | 4 | 44 |
+| 90d | 2026-09-07 | 3 | 5 | 2 | 8 | 6 | 44 |
+| last180d | 2026-06-09 | 5 | 11 | 3 | 19 | 7 | 99 |
+| 360d | 2025-12-11 | 8 | 42 | 3 | 62 | 21 | 248 |
+| last720d | 2024-12-16 | 14 | 84 | 4 | 171 | 48 | 536 |
 
 ## Release assets
 
@@ -137,4 +137,4 @@ Install metadata for jreleaser lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:25:33Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:12:29Z._
