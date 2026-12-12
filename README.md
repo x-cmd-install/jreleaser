@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 3 | 4 | 2 | 6 | 4 | 44 |
-| 90d | 2026-09-12 | 3 | 5 | 2 | 8 | 4 | 44 |
-| last180d | 2026-06-14 | 5 | 11 | 3 | 19 | 7 | 99 |
-| 360d | 2025-12-16 | 8 | 42 | 3 | 60 | 21 | 248 |
-| last720d | 2024-12-21 | 14 | 84 | 4 | 171 | 48 | 524 |
+| 30d | 2026-11-12 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 3 | 4 | 2 | 4 | 4 | 44 |
+| 90d | 2026-09-13 | 3 | 5 | 2 | 8 | 4 | 44 |
+| last180d | 2026-06-15 | 5 | 11 | 3 | 19 | 7 | 99 |
+| 360d | 2025-12-17 | 8 | 41 | 3 | 59 | 21 | 248 |
+| last720d | 2024-12-22 | 14 | 84 | 4 | 171 | 48 | 523 |
 
 ## Release assets
 
@@ -128,15 +128,6 @@ Lowest-scoring checks:
 | [jreleaser-tool-provider-1.27.0.jar.asc](https://github.com/jreleaser/jreleaser/releases/download/v1.27.0/jreleaser-tool-provider-1.27.0.jar.asc) | 821 B | `other` |
 | [VERSION](https://github.com/jreleaser/jreleaser/releases/download/v1.27.0/VERSION) | 7 B | `other` |
 
-## Distribution status
-
-Reported by **7** distros on [repology.org](https://repology.org/project/jreleaser). **6** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.27.0` | ✅ latest |
-| Alpine edge | `1.27.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for jreleaser lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `jreleaser` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -146,4 +137,4 @@ Install metadata for jreleaser lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:51:00Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:38:58Z._
