@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,251 · **Forks**: 162 · **Open issues**: 1,345 · **Contributors**: 116
+- **Stars**: 1,251 · **Forks**: 163 · **Open issues**: 1,345 · **Contributors**: 116
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 2 | 0 | 3 | 0 |
-| last60d | 2026-10-25 | 3 | 1 | 3 | 2 | 6 | 34 |
-| 90d | 2026-09-25 | 3 | 5 | 3 | 6 | 7 | 44 |
-| last180d | 2026-06-27 | 5 | 11 | 4 | 17 | 10 | 77 |
-| 360d | 2025-12-29 | 8 | 39 | 4 | 58 | 23 | 213 |
-| last720d | 2025-01-03 | 13 | 84 | 5 | 170 | 51 | 512 |
+| 30d | 2026-11-25 | 0 | 0 | 2 | 0 | 3 | 0 |
+| last60d | 2026-10-26 | 3 | 1 | 3 | 2 | 6 | 34 |
+| 90d | 2026-09-26 | 3 | 5 | 3 | 6 | 7 | 44 |
+| last180d | 2026-06-28 | 5 | 11 | 4 | 17 | 10 | 77 |
+| 360d | 2025-12-30 | 8 | 39 | 4 | 58 | 23 | 213 |
+| last720d | 2025-01-04 | 13 | 84 | 5 | 170 | 51 | 512 |
 
 ## Release assets
 
@@ -137,4 +137,4 @@ Install metadata for jreleaser lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:50:47Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:41:41Z._
