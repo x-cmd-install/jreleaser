@@ -14,12 +14,12 @@ x install jreleaser
 
 ## Code insight
 
-Total: **140,549** lines of code across **1868** files in the top 5 languages.
+Total: **140,023** lines of code across **1857** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 107,968 | 28,285 | 23,619 | 1241 |
-| Groovy | 18,771 | 7,190 | 4,128 | 328 |
+| Java | 107,416 | 27,960 | 23,554 | 1230 |
+| Groovy | 18,797 | 7,190 | 4,132 | 328 |
 | Pan | 7,525 | 540 | 1,268 | 279 |
 | Json | 2,790 | 0 | 2 | 19 |
 | Svg | 1,401 | 1 | 18 | 1 |
@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
 - **CI-Tests** (-1/10) — no pull request found
-- **Pinned-Dependencies** (-1/10) — internal error: internal error: invalid Dockerfile: LABEL must have two arguments
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -42,8 +42,8 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `2.0.0-SNAPSHOT` (2026-10-31)
-- **Last commit**: 2026-10-31
+- **Latest**: `early-access` (2026-10-31)
+- **Last commit**: 2026-12-26
 - **Assets in release**: 58
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 286 · **Open PRs**: 6 · **Closed issues**: 1217 · **Open issues**: 128 · **Commits**: 3065
+- **Releases**: 49 · **Merged PRs**: 286 · **Open PRs**: 6 · **Closed issues**: 1218 · **Open issues**: 127 · **Commits**: 3068
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 2 | 0 | 3 | 0 |
-| last60d | 2026-10-26 | 3 | 1 | 3 | 2 | 6 | 34 |
-| 90d | 2026-09-26 | 3 | 5 | 3 | 6 | 7 | 44 |
-| last180d | 2026-06-28 | 5 | 11 | 4 | 17 | 10 | 77 |
-| 360d | 2025-12-30 | 8 | 39 | 4 | 58 | 23 | 213 |
-| last720d | 2025-01-04 | 13 | 84 | 5 | 170 | 51 | 512 |
+| 30d | 2026-11-26 | 1 | 0 | 2 | 0 | 3 | 2 |
+| last60d | 2026-10-27 | 3 | 1 | 3 | 2 | 6 | 36 |
+| 90d | 2026-09-27 | 3 | 5 | 3 | 6 | 7 | 47 |
+| last180d | 2026-06-29 | 5 | 11 | 4 | 18 | 9 | 80 |
+| 360d | 2025-12-31 | 8 | 39 | 4 | 59 | 22 | 216 |
+| last720d | 2025-01-05 | 13 | 84 | 5 | 171 | 49 | 515 |
 
 ## Release assets
 
@@ -137,4 +137,4 @@ Install metadata for jreleaser lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:41:41Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:37:10Z._
