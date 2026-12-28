@@ -14,24 +14,24 @@ x install jreleaser
 
 ## 代码洞察
 
-合计: **140,023** 行代码（覆盖前 5 种语言、共 **1857** 个文件）。
+合计: **140,120** 行代码（覆盖前 5 种语言、共 **1858** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Java | 107,416 | 27,960 | 23,554 | 1230 |
-| Groovy | 18,797 | 7,190 | 4,132 | 328 |
+| Java | 107,515 | 27,983 | 23,584 | 1231 |
+| Groovy | 18,795 | 7,190 | 4,131 | 328 |
 | Pan | 7,525 | 540 | 1,268 | 279 |
 | Json | 2,790 | 0 | 2 | 19 |
 | Svg | 1,401 | 1 | 18 | 1 |
 
 ## OpenSSF Scorecard 评分
 
-总评分: **7.1 / 10**
+总评分: **6.8 / 10**
 
 评分最低的几项:
 
-- **CI-Tests** (-1/10) — no pull request found
-- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 1/29 approved changesets -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Pinned-Dependencies** (-1/10) — internal error: internal error: invalid Dockerfile: LABEL must have two arguments
 
 ## 源代码
@@ -43,27 +43,27 @@ x install jreleaser
 ## 发布
 
 - **最新版本**: `2.0.0-SNAPSHOT` (2026-10-31)
-- **最近提交**: 2026-12-26
+- **最近提交**: 2026-12-27
 - **Release 含资产**: 58 个
 
 ## 流行度
 
-- **Star**: 1,251 · **Fork**: 164 · **开放 issue**: 1,345 · **贡献者**: 116
+- **Star**: 1,251 · **Fork**: 164 · **开放 issue**: 1,345 · **贡献者**: 118
 
 ## 累计统计
 
-- **发布数**: 49 · **已合并 PR**: 286 · **开放 PR**: 7 · **已关闭 issue**: 1218 · **开放 issue**: 127 · **提交数**: 3068
+- **发布数**: 49 · **已合并 PR**: 288 · **开放 PR**: 6 · **已关闭 issue**: 1220 · **开放 issue**: 125 · **提交数**: 3091
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 2 | 0 | 3 | 0 | 3 | 2 |
-| last60d | 2026-10-28 | 3 | 1 | 4 | 2 | 6 | 36 |
-| 90d | 2026-09-28 | 3 | 5 | 4 | 6 | 7 | 47 |
-| last180d | 2026-06-30 | 4 | 11 | 5 | 18 | 9 | 80 |
-| 360d | 2026-01-01 | 7 | 39 | 5 | 59 | 22 | 216 |
-| last720d | 2025-01-06 | 13 | 84 | 6 | 171 | 49 | 515 |
+| 30d | 2026-11-28 | 2 | 2 | 2 | 2 | 1 | 24 |
+| last60d | 2026-10-29 | 3 | 3 | 3 | 4 | 4 | 25 |
+| 90d | 2026-09-29 | 3 | 7 | 3 | 8 | 5 | 70 |
+| last180d | 2026-07-01 | 4 | 13 | 4 | 20 | 7 | 103 |
+| 360d | 2026-01-02 | 7 | 41 | 4 | 61 | 20 | 231 |
+| last720d | 2025-01-07 | 13 | 86 | 5 | 172 | 47 | 538 |
 
 ## Release 资产
 
@@ -137,4 +137,4 @@ jreleaser 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T05:28:05Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T05:56:49Z._
