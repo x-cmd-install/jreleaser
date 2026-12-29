@@ -73,3 +73,15 @@
   status: newest
   licenses:
     - Apache-2.0
+- repo: vaur
+  srcname: jreleaser-bin
+  binname: jreleaser-bin
+  visiblename: jreleaser-bin
+  version: 1.24.0
+  origversion: 1.24.0-1
+  status: outdated
+  summary: An automation tool for Java and non-Java projects for creating releases and publishing artifacts.
+  maintainers:
+    - fereira@aur
+  licenses:
+    - Apache-2.0
