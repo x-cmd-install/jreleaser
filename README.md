@@ -26,7 +26,7 @@ Total: **140,120** lines of code across **1858** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **6.8 / 10**
+Overall score: **6.9 / 10**
 
 Lowest-scoring checks:
 
@@ -42,8 +42,8 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `2.0.0-SNAPSHOT` (2026-10-31)
-- **Last commit**: 2026-12-27
+- **Latest**: `early-access` (2026-10-31)
+- **Last commit**: 2026-12-31
 - **Assets in release**: 58
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 288 · **Open PRs**: 6 · **Closed issues**: 1220 · **Open issues**: 125 · **Commits**: 3091
+- **Releases**: 49 · **Merged PRs**: 288 · **Open PRs**: 6 · **Closed issues**: 1220 · **Open issues**: 125 · **Commits**: 3092
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 2 | 2 | 2 | 1 | 24 |
-| last60d | 2026-10-31 | 3 | 3 | 3 | 4 | 4 | 25 |
-| 90d | 2026-10-01 | 3 | 7 | 3 | 8 | 5 | 70 |
-| last180d | 2026-07-03 | 4 | 13 | 4 | 19 | 7 | 103 |
-| 360d | 2026-01-04 | 7 | 41 | 4 | 59 | 20 | 231 |
-| last720d | 2025-01-09 | 13 | 86 | 5 | 169 | 47 | 538 |
+| 30d | 2026-12-01 | 2 | 2 | 2 | 2 | 1 | 25 |
+| last60d | 2026-11-01 | 2 | 3 | 3 | 4 | 4 | 26 |
+| 90d | 2026-10-02 | 3 | 7 | 3 | 8 | 5 | 71 |
+| last180d | 2026-07-04 | 4 | 13 | 4 | 18 | 7 | 104 |
+| 360d | 2026-01-05 | 7 | 41 | 4 | 59 | 20 | 232 |
+| last720d | 2025-01-10 | 13 | 86 | 5 | 169 | 47 | 531 |
 
 ## Release assets
 
@@ -137,4 +137,4 @@ Install metadata for jreleaser lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T05:58:44Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T05:59:25Z._
