@@ -3,8 +3,8 @@
   srcname: jreleaser
   binname: jreleaser
   visiblename: jreleaser
-  version: 1.27.0
-  origversion: 1.27.0-r0
+  version: 1.28.0
+  origversion: 1.28.0-r0
   status: newest
   summary: Release projects quickly and easily with JReleaser
   maintainers:
@@ -16,8 +16,8 @@
   srcname: jreleaser
   binname: jreleaser-doc
   visiblename: jreleaser-doc
-  version: 1.27.0
-  origversion: 1.27.0-r0
+  version: 1.28.0
+  origversion: 1.28.0-r0
   status: newest
   summary: Release projects quickly and easily with JReleaser (documentation)
   maintainers:
@@ -41,12 +41,12 @@
   visiblename: JReleaser
   version: 1.27.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Release projects quickly and easily with JReleaser
 - repo: homebrew
   srcname: jreleaser
   visiblename: jreleaser
-  version: 1.27.0
+  version: 1.28.0
   origversion: null
   status: newest
   summary: Release projects quickly and easily with JReleaser
@@ -56,7 +56,7 @@
   visiblename: jreleaser
   version: 1.27.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Release projects quickly and easily with JReleaser
   maintainers:
     - aalmiray@github
@@ -68,7 +68,7 @@
   subrepo: main
   binname: jreleaser
   visiblename: jreleaser
-  version: 1.27.0
+  version: 1.28.0
   origversion: null
   status: newest
   licenses:
