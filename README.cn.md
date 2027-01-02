@@ -58,12 +58,12 @@ x install jreleaser
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 3 | 2 | 1 | 2 | 1 | 27 |
-| last60d | 2026-11-02 | 3 | 3 | 3 | 4 | 4 | 28 |
-| 90d | 2026-10-03 | 4 | 7 | 3 | 8 | 5 | 73 |
-| last180d | 2026-07-05 | 5 | 13 | 4 | 18 | 7 | 106 |
-| 360d | 2026-01-06 | 8 | 41 | 4 | 57 | 20 | 234 |
-| last720d | 2025-01-11 | 14 | 86 | 5 | 169 | 47 | 532 |
+| 30d | 2026-12-03 | 3 | 2 | 1 | 2 | 1 | 27 |
+| last60d | 2026-11-03 | 3 | 3 | 3 | 4 | 3 | 28 |
+| 90d | 2026-10-04 | 4 | 7 | 3 | 8 | 5 | 73 |
+| last180d | 2026-07-06 | 5 | 12 | 4 | 18 | 7 | 106 |
+| 360d | 2026-01-07 | 8 | 41 | 4 | 57 | 20 | 234 |
+| last720d | 2025-01-12 | 14 | 86 | 5 | 169 | 47 | 532 |
 
 ## Release 资产
 
@@ -128,15 +128,6 @@ x install jreleaser
 | [jreleaser-tool-provider-1.28.0.jar.asc](https://github.com/jreleaser/jreleaser/releases/download/v1.28.0/jreleaser-tool-provider-1.28.0.jar.asc) | 821 B | `other` |
 | [VERSION](https://github.com/jreleaser/jreleaser/releases/download/v1.28.0/VERSION) | 7 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/jreleaser) 上共有 **8** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**4** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `1.28.0` | ✅ latest |
-| Alpine edge | `1.28.0` | ✅ latest |
-
 ## 改进这些数据
 
 jreleaser 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `jreleaser` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -146,4 +137,4 @@ jreleaser 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T06:29:18Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T05:51:13Z._
